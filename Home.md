@@ -18,4 +18,4 @@ Tables in the wiki:
 
 ## Heading 2
 ### Heading 3
-[hi@yinkzz.com][mailto: hi@yinkzz.com]
+[hi@yinkzz.com](mailto: hi@yinkzz.com)
